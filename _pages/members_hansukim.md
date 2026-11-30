@@ -143,6 +143,11 @@ Hansu Kim is an Assistant Professor in the <a href="https://www.gachon.ac.kr/sma
          </a>
       </li>
       <li>
+         <a href="https://www.sciencedirect.com/journal/ocean-engineering" target="_blank" rel="noopener noreferrer">
+            Ocean Engineering, <em>Elsevier</em>
+         </a>
+      </li>
+      <li>
          <a href="https://www.sciencedirect.com/journal/pattern-recognition" target="_blank" rel="noopener noreferrer">
             Pattern Recognition, <em>Elsevier</em>
          </a>
