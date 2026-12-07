@@ -113,6 +113,11 @@ Hansu Kim is an Assistant Professor in the <a href="https://www.gachon.ac.kr/sma
          </a>
       </li>
       <li>
+         <a href="https://www.ijat.net/" target="_blank" rel="noopener noreferrer">
+            International Journal of Automotive Technology, <em>Korean Society of Automotive Engineers (KSAE)</em>
+         </a>
+      </li>
+      <li>
          <a href="https://academic.oup.com/jcde" target="_blank" rel="noopener noreferrer">
             Journal of Computational Design and Engineering, <em>Oxford University Press</em>
          </a>
