@@ -113,8 +113,8 @@ Hansu Kim is an Assistant Professor in the <a href="https://www.gachon.ac.kr/sma
          </a>
       </li>
       <li>
-         <a href="https://www.ijat.net/" target="_blank" rel="noopener noreferrer">
-            International Journal of Automotive Technology, <em>Korean Society of Automotive Engineers (KSAE)</em>
+         <a href="https://link.springer.com/journal/12239" target="_blank" rel="noopener noreferrer">
+            International Journal of Automotive Technology, <em>Springer</em>
          </a>
       </li>
       <li>
