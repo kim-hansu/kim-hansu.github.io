@@ -158,6 +158,11 @@ Hansu Kim is an Assistant Professor in the <a href="https://www.gachon.ac.kr/sma
          </a>
       </li>
       <li>
+         <a href="https://www.sciencedirect.com/journal/results-in-engineering" target="_blank" rel="noopener noreferrer">
+            Results in Engineering, <em>Elsevier</em>
+         </a>
+      </li>
+      <li>
          <a href="https://www.springer.com/journal/158/" target="_blank" rel="noopener noreferrer">
             Structural and Multidisciplinary Optimization, <em>Springer</em>
          </a>
