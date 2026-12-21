@@ -1,4 +1,3 @@
-<img width="1792" height="2305" alt="20261221_이지은 - 프로필_사진" src="https://github.com/user-attachments/assets/7718a817-a181-4ead-91e6-7f90f14ae1f8" />---
 layout: page
 title: "Members"
 permalink: /members/
