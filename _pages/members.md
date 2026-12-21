@@ -1,4 +1,4 @@
----
+<img width="1792" height="2305" alt="20261221_이지은 - 프로필_사진" src="https://github.com/user-attachments/assets/7718a817-a181-4ead-91e6-7f90f14ae1f8" />---
 layout: page
 title: "Members"
 permalink: /members/
@@ -59,3 +59,18 @@ permalink: /members/
 ### 📬 Contact
 * Lab: Room 326, Vision Tower, Gachon University, 1342 Seongnam-daero, Sujeong-gu, Seongnam 13120, Korea
 * Email: [jack4665@gachon.ac.kr](mailto:jack4665@gachon.ac.kr)
+
+## Jieun Lee (이지은)
+
+<div style="display: flex; justify-content: center; margin-bottom: 0.25rem;">
+  <img src="https://github.com/user-attachments/assets/4971fea3-3b1f-4401-b4c3-b995428a0ad8"
+       alt="Jieun Lee"
+       style="max-width: 100%; max-height: 25vh; height: auto; width: auto;">
+</div>
+
+### 🎓 Education
+* B.S., *Department of Smart Factory, Gachon University, Seongnam, Korea*, Present
+
+### 📬 Contact
+* Lab: Room 326, Vision Tower, Gachon University, 1342 Seongnam-daero, Sujeong-gu, Seongnam 13120, Korea
+* Email: [jinay7@gachon.ac.kr](mailto:jinay7@gachon.ac.kr)
