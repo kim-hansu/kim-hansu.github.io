@@ -81,6 +81,8 @@ Hansu Kim is an Assistant Professor in the <a href="https://www.gachon.ac.kr/sma
 ## 🖋️ Academic Activities
 <strong><a href="https://ksdo.net/" target="_blank" rel="noopener noreferrer">Academic Director, <em>Korean Society for Design Optimization (KSDO)</em></a></strong>
 
+<strong><a href="https://www.ksae.org/" target="_blank" rel="noopener noreferrer">Division Director, <em>Korean Society for Automotive Engineers (KSAE) Body & Safety </em></a></strong>
+
 <strong><a href="https://ksme.or.kr/" target="_blank" rel="noopener noreferrer">Industry–Academia Collaboration Director, <em>Korean Society of Mechanical Engineers (KSME) CAE & Applied Mechanics Division</em></a></strong>
 
 <strong><a href="http://assmo.org/" target="_blank" rel="noopener noreferrer">Local Organizing Committee, <em>Asian Congress of Structural and Multidisciplinary Optimization 2026 (ACSMO 2026)</em></a></strong>
